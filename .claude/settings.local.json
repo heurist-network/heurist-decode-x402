@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(nslookup:*)",
+      "Bash(del \"C:\\Users\\Balraj\\Documents\\GitHub\\space-transcribe\\test-deepgram.js\")",
+      "Bash(npx tsc:*)",
+      "Bash(npm run build:*)",
+      "mcp__ide__getDiagnostics",
+      "Read(//c/Users/Balraj/Documents/GitHub/space-transcribe/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
